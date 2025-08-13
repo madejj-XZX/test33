@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国采购代理服务 | KINCTON</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+     <div class="header" data-component="header"></div>
+
+
+   
+
+    <!-- 服务内容 -->
+    <section class="sourcing-section">
+        <div class="sourcing-container">
+            <h2 class="sourcing-section-title" data-zh="我们的服务" data-en="Our Services">我们的服务</h2>
+            
+            <div class="sourcing-services-grid">
+                <div class="sourcing-service-card sourcing-service-left">
+                    <h3 class="sourcing-service-heading" data-zh="推荐优质中国供应商" data-en="Premium Chinese Suppliers">推荐优质中国供应商</h3>
+                    <p class="sourcing-service-text" data-zh="我们长期合作、实地考察的工厂遍布广东、浙江、江苏等主要产区，覆盖品类包括：" 
+                       data-en="Our long-term partners and inspected factories are located in major production areas including Guangdong, Zhejiang, Jiangsu, etc., covering categories such as:">
+                       我们长期合作、实地考察的工厂遍布广东、浙江、江苏等主要产区，覆盖品类包括：
+                    </p>
+                    <ul class="sourcing-service-list">
+                        <li class="sourcing-service-item" data-zh="电子消费品" data-en="Consumer Electronics">电子消费品</li>
+                        <li class="sourcing-service-item" data-zh="家居用品" data-en="Home Goods">家居用品</li>
+                        <li class="sourcing-service-item" data-zh="服装箱包" data-en="Apparel & Bags">服装箱包</li>
+                        <li class="sourcing-service-item" data-zh="礼品与包装" data-en="Gifts & Packaging">礼品与包装</li>
+                        <li class="sourcing-service-item" data-zh="定制OEM/ODM产品" data-en="Custom OEM/ODM Products">定制OEM/ODM产品</li>
+                    </ul>
+                </div>
+                
+                <div class="sourcing-service-card sourcing-service-right">
+                    <h3 class="sourcing-service-heading" data-zh="工厂验厂 & 样品验收服务" data-en="Factory Audit & Sample Inspection">工厂验厂 & 样品验收服务</h3>
+                    <p class="sourcing-service-text" data-zh="您不在中国？我们在。我们的本地团队可为您提供：" 
+                       data-en="Not in China? We are. Our local team provides:">
+                       您不在中国？我们在。我们的本地团队可为您提供：
+                    </p>
+                    <ul class="sourcing-service-list">
+                        <li class="sourcing-service-item" data-zh="工厂实地考察、资质审核" data-en="On-site factory visits & qualification audits">工厂实地考察、资质审核</li>
+                        <li class="sourcing-service-item" data-zh="样品实拍验收，检查质量/做工/细节" data-en="Sample inspection with photos, checking quality/workmanship/details">样品实拍验收，检查质量/做工/细节</li>
+                        <li class="sourcing-service-item" data-zh="提供视频/照片/详细报告" data-en="Provide videos/photos/detailed reports">提供视频/照片/详细报告</li>
+                        <li class="sourcing-service-item" data-zh="可作为第三方立场，保障验收公正" data-en="Independent 3rd-party position ensures fair inspection">可作为第三方立场，保障验收公正</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 适合客户 -->
+    <section class="sourcing-section">
+        <div class="sourcing-container">
+            <h2 class="sourcing-section-title" data-zh="我们适合服务这些客户" data-en="Ideal For These Clients">我们适合服务这些客户</h2>
+
+            <div class="sourcing-client-grid">
+                <div class="sourcing-client-card">
+                    <h3 class="sourcing-client-title" data-zh="跨境卖家" data-en="Cross-border Sellers">跨境卖家</h3>
+                    <p class="sourcing-client-text" data-zh="想开发新产品的跨境卖家" data-en="Cross-border sellers looking to develop new products">想开发新产品的跨境卖家</p>
+                </div>
+
+                <div class="sourcing-client-card">
+                    <h3 class="sourcing-client-title" data-zh="品牌商" data-en="Brand Owners">品牌商</h3>
+                    <p class="sourcing-client-text" data-zh="想找OEM/ODM工厂的品牌商" data-en="Brand owners seeking OEM/ODM factories">想找OEM/ODM工厂的品牌商</p>
+                </div>
+
+                <div class="sourcing-client-card">
+                    <h3 class="sourcing-client-title" data-zh="批发商" data-en="Wholesalers">批发商</h3>
+                    <p class="sourcing-client-text" data-zh="希望扩展中国供应链的批发商与进口商" data-en="Wholesalers & importers expanding Chinese supply chains">希望扩展中国供应链的批发商与进口商</p>
+                </div>
+
+                <div class="sourcing-client-card">
+                    <h3 class="sourcing-client-title" data-zh="中大型买家" data-en="Mid/Large Buyers">中大型买家</h3>
+                    <p class="sourcing-client-text" data-zh="需第三方代验货验厂的中大型买家" data-en="Mid/large buyers needing 3rd-party inspection services">需第三方代验货验厂的中大型买家</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 为什么选择我们 -->
+    <section class="sourcing-section sourcing-why-choose">
+        <div class="sourcing-container">
+            <h2 class="sourcing-section-title" data-zh="为什么选择我们？" data-en="Why Choose Us?">为什么选择我们？</h2>
+            <div class="sourcing-service-card sourcing-centered-card">
+                <ul class="sourcing-centered-list">
+                    <li class="sourcing-service-item" data-zh="我们在中国本地，沟通高效，懂国际买家的需求" 
+                        data-en="Based in China with efficient communication, understanding international buyers' needs">
+                        我们在中国本地，沟通高效，懂国际买家的需求
+                    </li>
+                    <li class="sourcing-service-item" data-zh="深入工厂一线，比平台供应商更真实可靠" 
+                        data-en="Direct factory connections, more reliable than platform suppliers">
+                        深入工厂一线，比平台供应商更真实可靠
+                    </li>
+                    <li class="sourcing-service-item" data-zh="从筛选到交付，一站式服务，帮您节省时间与风险" 
+                        data-en="One-stop service from sourcing to delivery, saving your time and reducing risks">
+                        从筛选到交付，一站式服务，帮您节省时间与风险
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- 商品展示的页面?php include 'display_products.php'; ?> -->
+
+    <!-- CTA区域 -->
+    <section id="contact" class="sourcing-cta">
+        <div class="sourcing-container">
+            <h2 class="sourcing-section-title" data-zh="开始您的中国采购之旅" data-en="Start Your China Sourcing Journey">开始您的中国采购之旅</h2>
+            <p class="sourcing-cta-text" data-zh="欢迎添加微信/WhatsApp，告诉我们您的产品需求，我们将快速为您推荐合适工厂并安排验收！" 
+               data-en="Contact us via WeChat/WhatsApp, share your product needs, and we'll quickly recommend suitable factories and arrange inspections!">
+               欢迎添加微信/WhatsApp，告诉我们您的产品需求，我们将快速为您推荐合适工厂并安排验收！
+            </p>
+            <a href="contact.html" class="sourcing-cta-btn" data-zh="联系我们" data-en="Contact Us">联系我们</a>
+        </div>
+    </section>
+
+    <!-- 页脚 - 与首页保持一致 -->
+      <footer class="footer" data-component="footer"></footer>
+
+    <!-- 使用与首页相同的JS文件 -->
+    <script src="js/main.js"></script>
+</body>
+</html>

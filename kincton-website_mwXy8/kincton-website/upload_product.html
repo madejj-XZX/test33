@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>上传商品</title>
+</head>
+<body>
+
+<h2>上传商品</h2>
+
+<form action="upload_product.php" method="POST" enctype="multipart/form-data">
+  <label for="name">商品名称：</label><br />
+  <input type="text" id="name" name="name" required /><br /><br />
+
+  <label for="price">价格：</label><br />
+  <input type="number" id="price" name="price" step="0.01" required /><br /><br />
+
+  <label for="description">商品描述：</label><br />
+  <textarea id="description" name="description" rows="4" cols="40" required></textarea><br /><br />
+
+  <label for="image">商品图片（JPG/PNG/GIF，最大2MB）：</label><br />
+  <input type="file" id="image" name="image" accept=".jpg,.jpeg,.png,.gif" required /><br /><br />
+
+  <input type="submit" value="上传商品" />
+</form>
+
+</body>
+</html>

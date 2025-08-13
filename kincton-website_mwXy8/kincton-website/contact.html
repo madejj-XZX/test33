@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINCTON - 联系我们</title>
+  
+  <style>
+
+
+    main {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-info {
+      background-color: rgba(23, 42, 69, 0.5);
+      padding: 30px;
+      border-radius: 8px;
+      border: 1px solid rgba(100, 255, 218, 0.2);
+    }
+
+    .contact-info h2 {
+      margin-bottom: 20px;
+      color: #64ffda;
+    }
+
+    .contact-info p {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .contact-info a {
+      color: #64ffda;
+      text-decoration: none;
+    }
+
+    .social-links a {
+      font-size: 1.4rem;
+      margin-right: 15px;
+      color: #64ffda;
+      transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+      color: #fff;
+    }
+
+    iframe.map {
+      width: 100%;
+      height: 400px;
+      border: none;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+
+    .kincton-form {
+      padding: 30px;
+      background-color: rgba(23, 42, 69, 0.5);
+      border-radius: 8px;
+      border: 1px solid rgba(100, 255, 218, 0.2);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: #ccd6f6;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 15px;
+      background-color: #172a45;
+      border: 1px solid rgba(100, 255, 218, 0.3);
+      border-radius: 4px;
+      color: #ccd6f6;
+      font-family: inherit;
+    }
+
+    .form-group textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      background-color: transparent;
+      color: #64ffda;
+      border: 1px solid #64ffda;
+      padding: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: rgba(100, 255, 218, 0.1);
+    }
+
+    .success-message {
+      display: none;
+      color: #64ffda;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header" data-component="header"></div>
+
+  <main>
+    <h1 style="text-align:center; margin-bottom:40px;" data-zh="联系我们" data-en="Contact Us">联系我们</h1>
+
+    <div class="contact-container">
+      
+      <!-- 联系信息 -->
+      <div class="contact-info">
+        <h2 data-zh="保持联系" data-en="Get in Touch">保持联系</h2>
+        <p><i class="fa fa-envelope"></i> 邮箱: <a href="mailto:contact@kincton.com">contact@kincton.com</a></p>
+        <p><i class="fa fa-phone"></i> 电话: <a href="tel:+86138000000000000">+86 138 0000 0000</a></p>
+        <p><i class="fa fa-map-marker-alt"></i> 地址: 福建省厦门市思明区软件园观日路18号楼</p>
+        
+        <div class="social-links" style="margin-top:15px;">
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-weixin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <!-- Google 地图 -->
+        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2158.989773912559!2d118.17627094554601!3d24.486374230032922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34149a48e7ec6b05%3A0x9610f954575224e!2z5Lit5Zu956aP5bu655yB5Y6m6Zeo5biC5oCd5piO5Yy65Zu96LS45Y6m6Zeo5biC6L2v5Lu25Zut6KeC5pel6Lev77yR77yY5Y-35qW8IOmCruaUv-e8lueggTogMzYxMDE2!5e0!3m2!1szh-CN!2sjp!4v1755054062737!5m2!1szh-CN!2sjp" allowfullscreen></iframe>
+      </div>
+
+      <!-- 联系表单 -->
+      <div class="kincton-form">
+        <form id="googleForm" 
+              action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSeO3i2hi6MJl0XB10yoDV3yACk1n6VhstQdz2CKPPL8Ek1Y3g/formResponse" 
+              method="POST"
+              target="hidden-iframe">
+
+          <div class="form-group">
+            <label>姓名 *</label>
+            <input type="text" name="entry.1548207562" required>
+          </div>
+
+          <div class="form-group">
+            <label>国家 *</label>
+            <input type="text" name="entry.177440802" required>
+          </div>
+
+          <div class="form-group">
+            <label>电子邮箱 *</label>
+            <input type="email" name="entry.727367428" required>
+          </div>
+
+          <div class="form-group">
+            <label>WhatsApp</label>
+            <input type="text" name="entry.1660560683">
+          </div>
+
+          <div class="form-group">
+            <label>留言</label>
+            <textarea name="entry.56591844"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitBtn">提交</button>
+          <div class="success-message" id="successMessage">
+            ✓ 提交成功！我们已收到您的信息。
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <iframe name="hidden-iframe" style="display:none;"></iframe>
+    <footer class="footer" data-component="footer"></footer>
+<script src="js/main.js"></script>
+
+  <script>
+    document.getElementById('googleForm').addEventListener('submit', function(e) {
+      const btn = document.getElementById('submitBtn');
+      const originalText = btn.textContent;
+      btn.textContent = '提交中...';
+      btn.disabled = true;
+      
+      setTimeout(() => {
+        document.getElementById('successMessage').style.display = 'block';
+        btn.textContent = originalText;
+        btn.disabled = false;
+        this.reset();
+      }, 3000);
+    });
+  </script>
+</body>
+
+
+</html>

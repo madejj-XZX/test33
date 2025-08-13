@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>注册 - KINCTON</title>
+    <!-- 包含你的现有样式 -->
+</head>
+<body>
+    <div class="header" data-component="header"></div>
+    
+    <main class="auth-container">
+        <div class="auth-form">
+            <h2>注册</h2>
+            <?php if (isset($error)): ?>
+                <div class="alert alert-danger"><?= $error ?></div>
+            <?php endif; ?>
+            
+            <form action="register.php" method="post">
+                <div class="form-group">
+                    <label for="username">用户名</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">电子邮箱</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">密码</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn">注册</button>
+            </form>
+            
+            <p>已有账号？<a href="login.php">立即登录</a></p>
+        </div>
+    </main>
+    
+    <footer class="footer" data-component="footer"></footer>
+</body>
+</html>
